@@ -1,0 +1,80 @@
+/* General Styling */
+body {
+    font-family: "Arial", sans-serif;
+    text-align: center;
+    background: linear-gradient(to right, #1e3c72, #2a5298);
+    color: white;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header */
+header {
+    background: rgba(0, 0, 0, 0.7);
+    padding: 20px;
+    font-size: 22px;
+}
+
+/* Buttons */
+.next-btn, .back-btn, .submit-btn {
+    background: #ff8c00;
+    padding: 12px 20px;
+    color: white;
+    font-size: 18px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 20px;
+}
+
+.next-btn:hover, .back-btn:hover, .submit-btn:hover {
+    background: #ff6600;
+    transform: scale(1.1);
+}
+
+/* Question Section */
+#question-container {
+    margin: 20px;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 10px;
+}
+
+textarea {
+    width: 80%;
+    height: 100px;
+    margin-top: 10px;
+    padding: 10px;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+/* Webcam Container */
+#webcam-container {
+    position: fixed;
+    top: 10px;
+    right: 10px;
+    width: 250px;
+    height: auto;
+    display: none;
+    border-radius: 10px;
+    background: rgba(0, 0, 0, 0.7);
+    padding: 10px;
+    text-align: center;
+}
+
+#webcam {
+    width: 100%;
+    border-radius: 5px;
+}
+
+.close-btn {
+    margin-top: 10px;
+    background: red;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+    border-radius: 5px;
+}
